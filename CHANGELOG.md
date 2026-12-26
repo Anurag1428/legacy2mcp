@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Removed
+- **Removed the stale `uv.lock`.** It had not been updated since October,
+  listed only 5 of the current extras, pinned a zeep version flagged by
+  GHSA-26xg-pprf-xrpv, and could no longer be regenerated. Nothing installed
+  from it: CI uses pip, and `uvx` installs from PyPI.
+
 ### Security
 - **zeep 5 on Python 3.11+ (GHSA-26xg-pprf-xrpv).** zeep before 5.0.0 can accept a
   WS-Security signed message whose processed SOAP Body was never signed (XML
