@@ -14,7 +14,7 @@
 
 <div align="center">
   <strong>
-    <a href="https://owasp.org/projects/legacy2mcp">OWASP legacy2mcp</a> turns the systems you already run (a codebase, a SOAP service, a database, a REST API or a plain website) into a safe, typed, audit-logged MCP server for AI agents.
+    <a href="https://owasp.org/projects/legacy2mcp">OWASP legacy2mcp</a> turns any technology you already run, whether a codebase, a web service, a web API or a website, into a safe, typed, audit-logged MCP server for AI agents.
 
   Read-only by default. Every call audit-logged. No rewrite, no hand-written adapters, nothing uploaded.
   </strong>
