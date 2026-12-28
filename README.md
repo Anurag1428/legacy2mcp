@@ -1,157 +1,150 @@
 <!-- mcp-name: io.github.OWASP/legacy2mcp -->
 
 <p align="center">
-  <a href="https://owasp.org/projects/legacy2mcp">
-    <img src="assets/banner-analyze.svg" alt="OWASP legacy2mcp: analyze a codebase, label every business flow by risk, and turn the approved flows into safe MCP tools" width="100%" />
+  <a href="https://owasp.org/projects/legacy2mcp" target="_blank">
+    <img alt="OWASP legacy2mcp: analyze a codebase, label every business flow by risk, and turn the approved flows into safe MCP tools" src="assets/banner-analyze.svg" width="100%"/>
   </a>
 </p>
 
+<p align="center">
+<a href="https://github.com/OWASP/legacy2mcp/blob/main/LICENSE">
+  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License">
+</a>
+</p>
+
 <div align="center">
+  <strong>
+    <a href="https://owasp.org/projects/legacy2mcp">OWASP legacy2mcp</a> turns the systems you already run (a codebase, a SOAP service, a database, a REST API or a plain website) into a safe, typed, audit-logged MCP server for AI agents.
 
-# OWASP legacy2mcp
-
-**Built for insurance and regulated enterprises: legacy2mcp helps insurers, third-party
-administrators (TPAs), claims operations and compliance teams safely connect AI agents
-to the policy, claims and payment systems they already run. It is read-only by default,
-every call is audit-logged, and nothing writes until you allow it.**
-
-**Understand any codebase, then turn the flows you approve into a safe MCP server.**<br/>
-Python, JavaScript/TypeScript, Java, Kotlin, Scala, Elixir, Ruby, Perl, ColdFusion and Oracle PL/SQL.
-Offline, no API key, nothing executed or uploaded.
-
-<p>
-  <a href="https://owasp.org/projects/legacy2mcp"><img src="https://img.shields.io/badge/level-incubator-2f80ed?style=for-the-badge" alt="Level: Incubator" /></a>
-  <a href="https://owasp.org/projects/legacy2mcp"><img src="https://img.shields.io/badge/type-code-2f80ed?style=for-the-badge" alt="Type: Code" /></a>
-  <a href="https://owasp.org/slack/invite"><img src="https://img.shields.io/badge/slack-%23project--legacy2mcp-2f80ed?style=for-the-badge" alt="Slack: #project-legacy2mcp" /></a>
-  <a href="https://github.com/OWASP/legacy2mcp/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/OWASP/legacy2mcp/ci.yml?branch=main&label=build&style=for-the-badge" alt="Build status" /></a>
-</p>
-
-<p>
-  <a href="https://github.com/OWASP/legacy2mcp/blob/main/LICENSE"><img src="https://img.shields.io/github/license/OWASP/legacy2mcp?color=2f80ed&style=for-the-badge" alt="License" /></a>
-  <a href="https://github.com/OWASP/legacy2mcp/commits/main"><img src="https://img.shields.io/github/last-commit/OWASP/legacy2mcp?color=2f80ed&style=for-the-badge" alt="Last commit" /></a>
-  <a href="https://github.com/OWASP/legacy2mcp/graphs/contributors"><img src="https://img.shields.io/github/contributors/OWASP/legacy2mcp?color=2f80ed&style=for-the-badge" alt="Contributors" /></a>
-</p>
-
-<p>
-  <a href="https://github.com/OWASP/legacy2mcp/fork"><img src="https://img.shields.io/github/forks/OWASP/legacy2mcp?color=2f80ed&label=forks&style=for-the-badge" alt="Forks" /></a>
-  <a href="https://github.com/OWASP/legacy2mcp/stargazers"><img src="https://img.shields.io/github/stars/OWASP/legacy2mcp?color=2f80ed&label=stars&style=for-the-badge" alt="Stars" /></a>
-  <a href="https://pepy.tech/project/legacy2mcp"><img src="https://img.shields.io/pepy/dt/legacy2mcp?color=2f80ed&label=downloads&style=for-the-badge" alt="Downloads" /></a>
-</p>
-
-<p>
-  <a href="https://github.com/OWASP/legacy2mcp/issues"><img src="https://img.shields.io/github/issues/OWASP/legacy2mcp?color=2f80ed&label=issues&style=for-the-badge" alt="Issues" /></a>
-  <a href="https://github.com/OWASP/legacy2mcp/pulls"><img src="https://img.shields.io/github/issues-pr/OWASP/legacy2mcp?color=2f80ed&label=pull%20requests&style=for-the-badge" alt="Pull requests" /></a>
-</p>
-
-<p>
-  <a href="https://pypi.org/project/legacy2mcp/"><img src="https://img.shields.io/pypi/v/legacy2mcp?color=2f80ed&label=pypi&style=for-the-badge" alt="PyPI version" /></a>
-  <a href="https://pypi.org/project/legacy2mcp/"><img src="https://img.shields.io/pypi/pyversions/legacy2mcp?color=2f80ed&label=python&style=for-the-badge" alt="Python versions" /></a>
-  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.OWASP/legacy2mcp"><img src="https://img.shields.io/badge/mcp%20registry-io.github.OWASP%2Flegacy2mcp-2f80ed?style=for-the-badge" alt="MCP Registry" /></a>
-</p>
-
-<p>
-  <a href="https://github.com/OWASP/legacy2mcp"><img src="https://img.shields.io/badge/created-sep%2C%202026-2f80ed?style=for-the-badge" alt="Created: Sep 2026" /></a>
-</p>
-
+  Read-only by default. Every call audit-logged. No rewrite, no hand-written adapters, nothing uploaded.
+  </strong>
 </div>
 
-## What is legacy2mcp?
+<p align="center">
+  <br />
+  <a href="docs/analyze.md" rel="dofollow"><strong>Explore the docs »</strong></a>
+  <br />
 
-**Make your existing app AI-ready in seconds. No rewrite, no risk.**
+  <br />
+  <a href="demo/legacy2mcp-one-command-demo.mp4" rel="dofollow"><strong>Watch the 33-second demo »</strong></a>
+  <br />
+</p>
 
-▶️ **[Watch the 33-second demo](demo/legacy2mcp-one-command-demo.mp4)**: one `legacy2mcp init` command against openIMIS insurance data in Postgres, then questions answered from the live MCP server.
+<p align="center">
+  <a href="https://pypi.org/project/legacy2mcp/">PyPI</a>
+  ·
+  <a href="https://owasp.org/slack/invite">Join #project-legacy2mcp on OWASP Slack</a>
+  ·
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.OWASP/legacy2mcp">MCP Registry</a><br />
+</p>
+<p align="center">
+  <a href="docs/cli.md">CLI guide</a>
+  ·
+  <a href="docs/configuration.md">Configuration</a>
+  ·
+  <a href="docs/security.md">Security model</a>
+</p>
 
-legacy2mcp is an OWASP Incubator Project that gives AI agents safe access to the applications you already have. Point it at a Python, JavaScript/TypeScript, Java, Kotlin, Scala, Elixir, Ruby, Perl, ColdFusion or Oracle PL/SQL codebase and it generates an MCP server, with guardrails built in, for just the parts you approve.
+<br />
 
-### How it works
+<p align="center"><strong>Connect AI agents to:</strong></p>
+<div class="flex" align="center">
+  <img alt="PostgreSQL" title="PostgreSQL" src="https://cdn.simpleicons.org/postgresql" width="32">
+  <img alt="MySQL" title="MySQL" src="https://cdn.simpleicons.org/mysql" width="32">
+  <img alt="SQLite" title="SQLite" src="https://cdn.simpleicons.org/sqlite" width="32">
+  <img alt="MongoDB" title="MongoDB" src="https://cdn.simpleicons.org/mongodb" width="32">
+  <img alt="Redis" title="Redis" src="https://cdn.simpleicons.org/redis" width="32">
+  <img alt="Apache Cassandra" title="Apache Cassandra" src="https://cdn.simpleicons.org/apachecassandra" width="32">
+  <img alt="Elasticsearch" title="Elasticsearch" src="https://cdn.simpleicons.org/elasticsearch" width="32">
+  <img alt="RabbitMQ" title="RabbitMQ" src="https://cdn.simpleicons.org/rabbitmq" width="32">
+  <img alt="Apache Kafka" title="Apache Kafka" src="https://cdn.simpleicons.org/apachekafka" width="32">
+  <img alt="MQTT" title="MQTT" src="https://cdn.simpleicons.org/mqtt" width="32">
+  <img alt="SAP" title="SAP" src="https://cdn.simpleicons.org/sap" width="32">
+  <img alt="GraphQL" title="GraphQL" src="https://cdn.simpleicons.org/graphql" width="32">
+  <img alt="OpenAPI / REST" title="OpenAPI / REST" src="https://cdn.simpleicons.org/openapiinitiative" width="32">
+</div>
+<p align="center"><sub>…plus SOAP/WSDL, IBM MQ, Amazon SQS, JMS, gRPC, OPC UA, HL7 v2, SWIFT MT, ISO 8583, EDI, SFTP/FTP file drops and plain websites.</sub></p>
 
-```mermaid
-flowchart LR
-  A["Your codebase<br/>Python · JS/TS · Java · Kotlin · Scala · Elixir · Ruby · Perl · CFML · PL/SQL"] --> B["analyze<br/>entry points, flows,<br/>side effects"]
-  B --> C{"Risk per flow"}
-  C -->|read-only| D["report.html<br/>you tick the tools"]
-  C -->|low-risk write| D
-  C -->|high-risk| D
-  D -->|selections.json| E["generate<br/>config.yaml"]
-  E --> F["MCP server<br/>schema-validated,<br/>audit-logged"]
-  F --> G["AI agent /<br/>MCP client"]
+<p align="center"><strong>Understand the code behind them:</strong></p>
+<div class="flex" align="center">
+  <img alt="Python" title="Python" src="https://cdn.simpleicons.org/python" width="32">
+  <img alt="JavaScript" title="JavaScript" src="https://cdn.simpleicons.org/javascript" width="32">
+  <img alt="TypeScript" title="TypeScript" src="https://cdn.simpleicons.org/typescript" width="32">
+  <img alt="Java" title="Java" src="https://cdn.simpleicons.org/openjdk" width="32">
+  <img alt="Kotlin" title="Kotlin" src="https://cdn.simpleicons.org/kotlin" width="32">
+  <img alt="Scala" title="Scala" src="https://cdn.simpleicons.org/scala" width="32">
+  <img alt="Elixir" title="Elixir" src="https://cdn.simpleicons.org/elixir" width="32">
+  <img alt="Ruby" title="Ruby" src="https://cdn.simpleicons.org/ruby" width="32">
+  <img alt="Perl" title="Perl" src="https://cdn.simpleicons.org/perl" width="32">
+</div>
+<p align="center"><sub>…plus ColdFusion (CFML), Oracle PL/SQL and Classic ASP.</sub></p>
+
+<p align="center"><strong>With your favorite AI client:</strong></p>
+<div class="flex" align="center">
+  <a href="docs/clients.md#claude-desktop" title="Claude Desktop"><img alt="Claude Desktop" src="https://cdn.simpleicons.org/claude" width="32"></a>
+  <a href="docs/clients.md#claude-code" title="Claude Code"><img alt="Claude Code" src="https://cdn.simpleicons.org/anthropic" width="32"></a>
+  <a href="docs/clients.md#cursor" title="Cursor"><img alt="Cursor" src="https://cdn.simpleicons.org/cursor" width="32"></a>
+  <a href="docs/clients.md#vs-code" title="VS Code (GitHub Copilot)"><img alt="VS Code (GitHub Copilot)" src="https://cdn.simpleicons.org/githubcopilot" width="32"></a>
+  <a href="docs/clients.md#mcp-inspector" title="MCP Inspector"><img alt="MCP Inspector" src="https://cdn.simpleicons.org/modelcontextprotocol" width="32"></a>
+</div>
+
+<br />
+
+## 🔌 See legacy2mcp in action
+
+<p align="center">
+  <a href="demo/legacy2mcp-one-command-demo.mp4" target="_blank">
+    <img alt="One legacy2mcp init command against openIMIS insurance data in Postgres, then questions answered from the live MCP server (33 seconds)" src="assets/demo-video.png" />
+  </a>
+</p>
+
+## ✨ Features
+
+| ![Executive summary of the analysis report: KPIs, recommended first steps and flow-risk breakdown](assets/report-summary.png) | ![Proposed agent topology: a coordinator, specialist agents per domain, and approval gates in front of write tools](assets/report-topology.png) |
+| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| ![One command: legacy2mcp init against a Postgres database](assets/demo-command.png) | ![Then ask: an answer served from the live MCP server](assets/demo-answer.png) |
+
+# Intro
+
+- Map every entry point in an existing codebase (HTTP routes, CLI commands, scheduled jobs, queue consumers) and the business flow behind it.
+- Label each flow **read-only**, **low-risk write** or **high-risk**, with the file and line behind every reason.
+- Get proposed MCP tools, an agent setup with approval points, and a phased roadmap in one offline report.
+- Generate an MCP server for only the flows you approve, or point `legacy2mcp init` straight at a live SOAP service, database, REST API or website.
+- Every tool call is schema-validated before it reaches your backend and written to an audit log.
+
+## Tech Stack
+
+- Python 3.10+
+- The official MCP Python SDK (stdio and streamable HTTP transports)
+- zeep (SOAP/WSDL introspection)
+- tree-sitter (static code analysis, nothing executed)
+- Pydantic + JSON Schema (typed, validated tool inputs)
+
+## Quick Start
+
+```bash
+pip install "legacy2mcp[analyze]"
+legacy2mcp start
 ```
 
-1. **Map**: finds every entry point (HTTP routes, CLI commands, scheduled jobs, queue consumers) and the business flow behind it.
-2. **Rate**: labels each flow read-only, low-risk write, or high-risk, with the file and line behind every reason.
-3. **Report**: proposes MCP tools, an agent setup with approval points, and a phased roadmap.
-4. **Generate**: builds a server for only the flows you approve. Read-only by default, every call schema-validated and audit-logged.
-
-### Why teams use it
-
-- No hand-written MCP adapters for every endpoint
-- No dangerous operations slipping through unnoticed
-- Works with the code you already have
-
-> **Private by design.** Everything runs locally. Your code is parsed, never imported or executed, and nothing is uploaded. Optional AI enrichment is off unless you provide a key, and it only runs after you confirm. See [Data flow and privacy](https://github.com/OWASP/legacy2mcp/blob/main/docs/security.md#data-flow-and-privacy) and the [analyze guide](https://github.com/OWASP/legacy2mcp/blob/main/docs/analyze.md).
-
-## Quick start
-
-**New here?** Run `legacy2mcp start`. It asks what you have and runs the right command. If something doesn't work, `legacy2mcp doctor` checks your install and prints the exact fix.
+`legacy2mcp start` asks what you have and runs the right command. No install? `uvx legacy2mcp start` runs it without installing anything. If something doesn't work, `legacy2mcp doctor` checks your install and prints the exact fix.
 
 | You have | Run |
 |---|---|
-| A codebase on your computer (Python, JS/TS, Java, Kotlin, Scala, Elixir, Ruby, Perl, CFML, PL/SQL) | `legacy2mcp analyze ./my-app` |
+| A codebase on your computer | `legacy2mcp analyze ./my-app --no-ai` |
 | A SOAP service (WSDL URL) | `legacy2mcp init --wsdl-url <url>` |
 | A REST API | `legacy2mcp init --rest-url <url>` |
 | A website or web app | `legacy2mcp init --webpage-url <url>` |
 | A database | `legacy2mcp init --db-dialect <dialect> --db-dsn-env <ENV_VAR>` |
-| No idea yet | `legacy2mcp start` |
 
-No install? `uvx legacy2mcp start` runs it without installing anything.
-
-You need Python 3.10+ and a local Python, JavaScript/TypeScript, Java, Kotlin, Scala, Elixir, Ruby,
-Perl, ColdFusion or Oracle PL/SQL project.
-No API key. Nothing in your project is run or uploaded.
-
-**1. Install**
+For a codebase, open `legacy2mcp-analysis/report.html`, tick the tools you want (read-only tools are ticked for you), export `selections.json`, then:
 
 ```bash
-pip install "legacy2mcp[analyze]"
-```
-
-**2. Analyze your project**
-
-```bash
-legacy2mcp analyze ./my-app --no-ai
-```
-
-This creates a `legacy2mcp-analysis/` folder with `report.html` in it.
-
-**3. Review the report**
-
-Open `legacy2mcp-analysis/report.html` in your browser. Every business flow is
-labelled **read-only**, **low-risk write** or **high-risk**, with the file and
-line behind each label. Under **Proposed MCP tools**, tick the tools you want
-(read-only tools are ticked for you) and click **Export selections.json**.
-
-**4. Generate the server config**
-
-```bash
-legacy2mcp generate ./legacy2mcp-analysis \
-  --selections ~/Downloads/selections.json \
-  --base-url https://staging.my-app.example
-```
-
-- `--selections`: the file you exported in step 3. Leave it out to use the
-  read-only tools only.
-- `--base-url`: where your app is running, so the tools can call it.
-
-This writes `config.yaml`. Write tools stay hidden unless you add `--allow-writes`.
-
-**5. Connect it to your AI client**
-
-Check the tools, then add this to your MCP client's config (Claude Desktop,
-Cursor, VS Code, Claude Code):
-
-```bash
+legacy2mcp generate ./legacy2mcp-analysis --selections selections.json --base-url https://staging.my-app.example
 legacy2mcp inspect --config config.yaml
 ```
+
+Add it to your MCP client (Claude Desktop, Claude Code, Cursor, VS Code). Per-client setup is in [docs/clients.md](docs/clients.md).
 
 ```json
 {
@@ -164,158 +157,66 @@ legacy2mcp inspect --config config.yaml
 }
 ```
 
-Per-client setup: [docs/clients.md](docs/clients.md).
-
-## What the report shows
-
-<p align="center">
-  <img src="assets/report-summary.png" alt="legacy2mcp report: executive summary with KPIs, recommended first steps and flow-risk breakdown" width="820">
-</p>
-
-- Every entry point (HTTP routes, CLI commands, scheduled jobs, queue
-  consumers), what it calls, and its side effects: database writes, outbound
-  HTTP, email, payments, queues, auth changes.
-- A risk label and reasons for every flow, linked to the source line.
-- The proposed MCP tools, an agent setup with approval points on every
-  write, and a phased roadmap.
-
-<p align="center">
-  <img src="assets/report-topology.png" alt="Proposed agent topology: a coordinator, specialist agents per domain, and approval gates in front of write tools" width="760">
-</p>
-
-See a [sample report from a real open-source app](docs/sample-report/).
+The full walkthrough is in the [analyze guide](docs/analyze.md) and the [CLI guide](docs/cli.md). See also a [sample report from a real open-source app](docs/sample-report/).
 
 ## Supported frameworks
 
-- **Python:** Flask, FastAPI, Django, click/typer, argparse, Celery, APScheduler
-- **JavaScript / TypeScript:** Express, Fastify, NestJS controllers and route guards, Next.js API routes, commander,
-  node-cron, BullMQ, amqplib, kafkajs
-- **Java:** Spring Boot (`@RestController`, `@Controller`, `@RequestMapping`),
-  Java Servlets (`@WebServlet`, `WEB-INF/web.xml`), JAX-RS (`@Path`)
-- **Kotlin:** Spring Boot (`@RestController`, `@Controller`, `@RequestMapping`,
-  `@GetMapping`/…), `@Scheduled` jobs, Ktor (`routing { }` with `route(…)`,
-  `method(…)`, `authenticate { }`, the `get`/`post`/… verbs
-  and same-file `fun Route.x()` groups)
-- **Scala:** Play's `conf/routes` table (verbs, `:id`/`*file`/`$id<regex>`
-  paths, `->` route-table includes, `@` injected controllers) and the Akka
-  HTTP / Pekko directive DSL (`path`, `pathPrefix`, `concat`, `~`, `&`
-  conjunctions, the `get`/`post`/… verbs, `authenticateBasic`/
-  `authenticateOAuth2`/`authorize`); Play action builders as authentication.
-  Slick, Anorm, Doobie and Quill, Play WS / sttp / `Http().singleRequest`,
-  play-mailer, Stripe and Kafka producers
-- **Elixir:** Phoenix router scopes, HTTP verbs and `resources`; Ecto `Repo`
-  operations and SQL queries; HTTPoison, Req, Tesla, Swoosh, Bamboo, Stripe,
-  File mutations and Oban worker modules. Install the optional parser with
-  `pip install "legacy2mcp[analyze]"`. Broadway `handle_message/3` and
-  `handle_batch/4` callbacks are recognized. Quantum recognizes literal
-  `config ..., Scheduler, jobs: [{cron, {Module, :function, args}}]` entries;
-  dynamic job lists and callback closures are not inferred.
+| Language | Frameworks and jobs |
+|---|---|
+| **Python** | Flask, FastAPI, Django, click/typer, argparse, Celery, APScheduler |
+| **JavaScript / TypeScript** | Express, Fastify, NestJS (controllers and route guards), Next.js API routes, commander, node-cron, BullMQ, amqplib, kafkajs |
+| **Java** | Spring Boot, Java Servlets (`@WebServlet`, `web.xml`), JAX-RS |
+| **Kotlin** | Spring Boot, `@Scheduled` jobs, Ktor routing |
+| **Scala** | Play `conf/routes`, Akka HTTP / Pekko directives |
+| **Elixir** | Phoenix routers, Ecto, Oban, Broadway, Quantum |
+| **Ruby** | Rails routes, Sinatra, ActiveJob/Sidekiq, Rake, `whenever` |
+| **Perl** | CGI, Mojolicious, Dancer/Dancer2, Catalyst |
+| **ColdFusion (CFML)** | `.cfm` pages, remote CFC methods, ColdBox, FW/1 |
+| **Oracle PL/SQL** | Packages, ORDS REST handlers, Oracle Scheduler, `DBMS_JOB` |
+| **Classic ASP** | `.asp` pages and `#include`d modules, ADO, CDO, `MSXML2` |
 
-- **Ruby:** Rails `config/routes.rb` (`resources`/`resource` with
-  `only:`/`except:`, `namespace`/`scope`, nested resources, `member`/
-  `collection`), Sinatra routes, ActiveJob/Sidekiq `perform`, Rake tasks and
-  `whenever` schedules; ActiveRecord, raw SQL, `Net::HTTP`/Faraday/HTTParty/
-  RestClient, Stripe/Braintree, ActionMailer, `perform_later`/`perform_async`,
-  `File` writes and Devise auth. Install the optional parser with
-  `pip install "legacy2mcp[analyze]"`.
+Every flag, the side effects detected per language, and optional AI enrichment (bring your own key) are in the [analyze guide](docs/analyze.md). Each adapter's settings are in [Configuration](docs/configuration.md).
 
-- **Perl:** CGI scripts (one route at the file's own path), Mojolicious::Lite
-  routes and Mojolicious route tables (`$r->get('/x')->to('orders#create')`,
-  `$r->under('/admin')` bridges), Dancer/Dancer2 routes with `prefix`, and
-  Catalyst `:Path`/`:Local`/`:Global`/`:Chained` actions with `:Args` and
-  `:CaptureArgs`; DBI `do`/`prepare`/`execute` with the table and verb from the
-  SQL, DBIx::Class, LWP/HTTP::Tiny/Mojo::UserAgent, Net::SMTP/Email::Sender and
-  `sendmail` pipes, file writes and auth calls. Install the optional parser with
-  `pip install "legacy2mcp[analyze]"`.
-- **ColdFusion (CFML):** Every `.cfm` page at its path; CFC methods with
-  `access="remote"`; ColdBox handler actions and FW/1 controller actions;
-  `<cfquery>`/`queryExecute()`, `<cfstoredproc>`, `<cfhttp>`, `<cfmail>`,
-  `<cffile>` and the `file*()` functions, and `<cflogin>` auth. Read with a
-  built-in tag scanner plus a separate script scanner, so there is no parser
-  to install.
+<br />
+<br />
 
-- **Oracle PL/SQL:** Package procedures and functions, ORDS REST
-  handlers, Oracle Scheduler and legacy `DBMS_JOB` jobs.
+## Hand-written MCP server vs. legacy2mcp
 
-- **Classic ASP:** `.asp` pages (`Request.Form` → `POST`, `Request.QueryString`
-  query inputs) and `#include`d `.inc` modules; ADO `Conn.Execute` /
-  `Recordset` SQL, `CDO.Message.Send`, `MSXML2.ServerXMLHTTP`, and
-  `Scripting.FileSystemObject` writes (analyzed statically, never executed).
+| Area | Hand-written MCP server | legacy2mcp |
+|---|---|---|
+| **Setup time** | Days to weeks per system: write an adapter and a schema for every endpoint | One command per system, then review the generated config |
+| **Knowing what's safe to expose** | Read the code yourself and hope nothing writes | Every flow labelled read-only, low-risk write or high-risk, with the file and line behind each reason |
+| **Writes** | Whatever you wired up | Hidden unless you set `allow_write_operations: true` |
+| **Input validation** | Up to each handler | Every call checked against a JSON Schema before it reaches your backend |
+| **Audit trail** | Build your own | Every tool call written to an audit log |
+| **Database access** | Often raw SQL | An explicit table and column allowlist from the live schema, never arbitrary SQL |
+| **Your code and data** | Depends on the tools you use | Parsed, never imported or executed; nothing uploaded |
+| **Secrets** | Often in config files | Read from environment variables named in the config |
+| **Cost** | Engineering time | Free and open source (Apache 2.0) |
 
-Full list, AI enrichment (optional, bring your own key) and every flag:
-[analyze guide](docs/analyze.md).
+<br />
+<br />
 
-## Safe by default
+## Security and privacy
 
-- Nothing in the scanned repo is imported, executed or sent anywhere.
+- Nothing in the scanned repo is imported, executed or sent anywhere. Everything runs locally.
 - Generated servers are read-only unless you opt in to writes.
-- Every tool call is schema-validated before it reaches your backend and
-  written to an audit log.
-- AI enrichment is off unless you provide a key; it never changes a risk
-  level or which tools are selected.
+- Every tool call is schema-validated before it reaches your backend, and written to an audit log.
+- AI enrichment is off unless you provide a key, it only runs after you confirm, and it never changes a risk level or which tools are selected.
+- Credentials come from environment variables, never from the YAML itself.
 
-See the [security model](docs/security.md).
-
-> [!TIP]
-> Already have a SOAP service, database, REST API or website instead of a
-> codebase? `legacy2mcp init` connects to it directly. A page behind a login
-> works too: save it from the browser and pass it as `--html-file`. See the
-> [CLI guide](docs/cli.md). RabbitMQ, IBM MQ and Amazon SQS queues and Kafka
-> topics can be served too, with read-only peek/browse (and, on SQS, depth) and
-> opt-in publish/put tools: see
-> [Configuration](docs/configuration.md#point-it-at-a-rabbitmq-queue). JMS
-> queues and topics (ActiveMQ / Artemis over STOMP) work the same way, with
-> allowlisted destinations, read-only browse and opt-in send tools: see
-> [Configuration](docs/configuration.md#point-it-at-a-jms-queue-or-topic). MQTT
-> telemetry topics get read-only `latest_` tools for retained or recent values
-> and opt-in publish tools: see
-> [Configuration](docs/configuration.md#point-it-at-mqtt-telemetry). OPC UA
-> variables get one read-only tool each, with value, unit and status: see
-> [Configuration](docs/configuration.md#point-it-at-opc-ua-variables). Redis
-> keys work the same way: allowlisted patterns, read-only by default, with
-> opt-in writes: see
-> [Configuration](docs/configuration.md#point-it-at-a-redis-key-space). HL7 v2
-> endpoints over MLLP get read-only tools for allowlisted QBP/QRY queries, with
-> social security numbers masked by default: see
-> [Configuration](docs/configuration.md#query-an-hl7-v2-mllp-endpoint). Folders
-> of SWIFT MT103 payments and MT940 statements get read-only tools that mask
-> account numbers and check each statement's balance: see
-> [Configuration](docs/configuration.md#read-swift-mt-files). CSV and
-> fixed-width files dropped on an SFTP or FTP server can be listed and read as
-> rows, with opt-in delivery of new files: see
-> [Configuration](docs/configuration.md#point-it-at-sftp-or-ftp-file-drops). A
-> read-only [SAP RFC / BAPI adapter](docs/configuration.md#sap-rfc--bapi)
-> exposes explicitly allowlisted functions when you provide the NW RFC SDK
-> and a compatible `pyrfc` module. Captured ISO 8583 messages can be decoded
-> read-only against allowlisted local specs with sensitive fields masked: see
-> [Configuration](docs/configuration.md#decode-captured-iso-8583-messages).
-
-## Documentation
-
-- [Analyze guide](docs/analyze.md) · [CLI guide](docs/cli.md) ·
-  [Configuration](docs/configuration.md) · [How it works](docs/how-it-works.md)
-- [Clients](docs/clients.md) · [Security model](docs/security.md) ·
-  [Roadmap](docs/roadmap.md) · [Changelog](CHANGELOG.md)
-- [Adding an adapter](docs/adding-an-adapter.md) · [Adding an analyzer](docs/adding-an-analyzer.md)
+See the [security model](docs/security.md) and [Data flow and privacy](docs/security.md#data-flow-and-privacy). Report security issues privately per the [security policy](SECURITY.md).
 
 ## Community and contributing
 
 - **OWASP Slack:** [`#project-legacy2mcp`](https://owasp.org/slack/invite)
-- **Issues:** https://github.com/OWASP/legacy2mcp/issues ·
-  good starting points are labeled [`good first issue`](https://github.com/OWASP/legacy2mcp/labels/good%20first%20issue)
-- **Add a legacy technology:** help legacy2mcp reach more systems with a new
-  [adapter](docs/adding-an-adapter.md) (mainframe, IBM i, LDAP, MQ, …) or a new
-  [language analyzer](docs/adding-an-analyzer.md) (C#, PHP, …). See the
-  [`legacy-tech`](https://github.com/OWASP/legacy2mcp/labels/legacy-tech) issues.
-- **Contributing:** see [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md)
-- **Security issues:** report privately per the [security policy](SECURITY.md)
+- **Issues:** good starting points are labelled [`good first issue`](https://github.com/OWASP/legacy2mcp/labels/good%20first%20issue). To add a legacy system, see [adding an adapter](docs/adding-an-adapter.md), [adding an analyzer](docs/adding-an-analyzer.md) and the [`legacy-tech`](https://github.com/OWASP/legacy2mcp/labels/legacy-tech) issues.
+- **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md)
+- **Docs:** [How it works](docs/how-it-works.md) · [Roadmap](docs/roadmap.md) · [Changelog](CHANGELOG.md)
 
-## Authors & maintainers
+### Authors & maintainers
 
 - **[Balaji Venkatasubramaniyar](https://github.com/bvenkata)**: Project Creator and Lead Maintainer
-
-### Core team
-
 - **[J Jeffrey Shalom](https://github.com/jeffrey-theog06)**: Core Team Member (Java analyzer)
 - **[Rahul Jha](https://github.com/rahulsjha)**: Core Team Member (saved HTML pages, live database configs, HTTP transport)
 
@@ -329,7 +230,7 @@ Thank you to everyone who has contributed code, docs and fixes to legacy2mcp:
 
 See the full list on the [contributors graph](https://github.com/OWASP/legacy2mcp/graphs/contributors). If legacy2mcp helps you, a ⭐ on the repo helps others find it.
 
-## How to cite
+### How to cite
 
 Use GitHub's "Cite this repository" button ([CITATION.cff](CITATION.cff)), or:
 
@@ -344,6 +245,10 @@ Use GitHub's "Cite this repository" button ([CITATION.cff](CITATION.cff)), or:
 
 ## License
 
-Apache 2.0. See [LICENSE](LICENSE).
+This repository's source code is available under the [Apache 2.0 license](LICENSE).
 
-<div align="center"><sub>OWASP legacy2mcp · an <a href="https://owasp.org/projects/legacy2mcp">OWASP Foundation</a> project</sub></div>
+<br /><br />
+
+<p align="center">
+  <a href="https://owasp.org/projects/legacy2mcp"><img src="https://img.shields.io/badge/OWASP-Incubator%20Project-2f80ed?style=for-the-badge" alt="OWASP Incubator Project"></a>
+</p>
