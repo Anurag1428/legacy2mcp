@@ -13,6 +13,7 @@ from pathlib import Path
 
 from legacy2mcp import client_snippet, detect, webui
 from legacy2mcp._url_userinfo import strip_url_userinfo
+from legacy2mcp.adapters.base import AdapterError
 from legacy2mcp.adapters.soap.adapter import HIDDEN_REASON_LABELS, SoapAdapter
 from legacy2mcp.config import ConfigError, Legacy2McpConfig, SoapAdapterSettings, load_config
 from legacy2mcp.discovery import (
@@ -57,7 +58,9 @@ def _cmd_run(args: argparse.Namespace) -> None:
     config = _load_config_or_exit(args.config)
     try:
         app = Legacy2McpApp(config)
-    except NoToolsError as exc:
+    except (NoToolsError, AdapterError) as exc:
+        # A config that loads but whose endpoint does not answer is the same
+        # kind of user mistake as a bad config file: one line, not a traceback.
         print(f"error: {exc}", file=sys.stderr)
         sys.exit(1)
 
@@ -146,7 +149,11 @@ def _cmd_inspect(args: argparse.Namespace) -> None:
     to start a server with nothing to serve."""
     logging.basicConfig(level=logging.WARNING)
     config = _load_config_or_exit(args.config)
-    app = Legacy2McpApp(config, require_tools=False)
+    try:
+        app = Legacy2McpApp(config, require_tools=False)
+    except AdapterError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        sys.exit(1)
     try:
         _print_soap_operation_reports(app)
         tools = [
@@ -669,7 +676,7 @@ def _serve_demo(
     config path to point it at, open a browser, and block until Ctrl+C."""
     try:
         app = Legacy2McpApp(app_config)
-    except NoToolsError as exc:
+    except (NoToolsError, AdapterError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         sys.exit(1)
     try:

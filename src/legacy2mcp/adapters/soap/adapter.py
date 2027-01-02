@@ -44,6 +44,7 @@ from zeep.proxy import ServiceProxy
 from zeep.transports import Transport
 from zeep.wsdl.bindings.soap import SoapBinding
 
+from legacy2mcp._url_userinfo import strip_url_userinfo
 from legacy2mcp.adapters.base import AdapterError, BaseAdapter, ToolDefinition
 from legacy2mcp.config import (
     BasicAuthConfig,
@@ -177,11 +178,21 @@ class SoapAdapter(BaseAdapter):
                 return content
 
             transport.load = load_and_keep
-            client = zeep.Client(
-                self.settings.wsdl_url,
-                transport=transport,
-                wsse=self._build_wsse(),
-            )
+            try:
+                client = zeep.Client(
+                    self.settings.wsdl_url,
+                    transport=transport,
+                    wsse=self._build_wsse(),
+                )
+            except Exception as exc:
+                # Loading the WSDL is the first network call this adapter
+                # makes, so a refused connection, a timeout or an unparseable
+                # document lands here. Report it the way every other adapter
+                # reports a failed connect, not as a bare traceback (#745).
+                raise AdapterError(
+                    "Could not load the WSDL from "
+                    f"'{strip_url_userinfo(self.settings.wsdl_url)}': {exc}"
+                ) from exc
             transport.load = original_load
             roots = [parse_xml(doc, transport) for doc in documents]
             enumerations = XsdEnumerations(roots)

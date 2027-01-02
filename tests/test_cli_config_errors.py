@@ -93,3 +93,37 @@ def test_load_config_still_loads_a_good_file(tmp_path):
     good.write_text("server:\n  name: ok\nadapters: []\n", encoding="utf-8")
 
     assert load_config(str(good)).server.name == "ok"
+
+
+# A config that loads but whose endpoint does not answer is the same kind of
+# user mistake as a bad config file, so run/inspect print one line, not a
+# traceback (#745).
+
+
+def _unreachable_soap_config(tmp_path):
+    path = tmp_path / "dead-wsdl.yaml"
+    path.write_text(
+        "adapters:\n"
+        "  - id: legacy\n"
+        "    type: soap\n"
+        "    config:\n"
+        "      wsdl_url: http://127.0.0.1:9/x?wsdl\n",
+        encoding="utf-8",
+    )
+    return str(path)
+
+
+@pytest.mark.parametrize("cmd, make_args", COMMANDS)
+def test_unreachable_adapter_prints_clean_error(cmd, make_args, tmp_path, capsys):
+    path = _unreachable_soap_config(tmp_path)
+
+    with pytest.raises(SystemExit) as excinfo:
+        cmd(make_args(path))
+
+    assert excinfo.value.code == 1
+    err = capsys.readouterr().err
+    assert err.startswith("error: ")
+    assert "Could not load the WSDL" in err
+    assert "http://127.0.0.1:9/x?wsdl" in err
+    assert "Traceback" not in err
+    assert err.count("\n") == 1  # one line
